@@ -6,9 +6,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-
-# Dr. Pathak’s Gossypium Research Group
-Discover our research activities, publications, team members and academic contributions.
 <div class="cotton-hero">
   <div class="cotton-hero-content">
     <p class="hero-eyebrow">PUNJAB AGRICULTURAL UNIVERSITY · LUDHIANA</p>
