@@ -36,3 +36,116 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* =================================
+   PATHAK GOSSYPIUM RESEARCH GROUP
+   Homepage design
+================================= */
+
+.cotton-hero {
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  padding: 65px 7%;
+  background:
+    linear-gradient(90deg, rgba(12, 39, 25, 0.88), rgba(12, 39, 25, 0.18)),
+    url('/professor-website-demo/images/Sunlit%20PAU%20Cotton%20Fields.png')
+    center 48% / cover no-repeat;
+  color: white;
+}
+
+.cotton-hero-content {
+  max-width: 680px;
+}
+
+.hero-eyebrow,
+.section-label,
+.section-heading span {
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cotton-hero h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+}
+
+.cotton-hero h3 {
+  color: white;
+  font-weight: 400;
+}
+
+.hero-line {
+  width: 65px;
+  height: 3px;
+  background: #c6d9a5;
+  margin: 25px 0;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 23px;
+  background: #e4edd7;
+  color: #183d29 !important;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+.research-section,
+.group-intro {
+  padding: 65px 5%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-heading h2,
+.group-intro h2 {
+  font-family: Georgia, serif;
+  color: #214c35;
+  font-size: 34px;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.research-card {
+  padding: 27px;
+  background: #f5f8f2;
+  border-bottom: 3px solid #547d55;
+  border-radius: 4px;
+  transition: transform 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-5px);
+}
+
+.research-card h3 {
+  color: #285238;
+  font-family: Georgia, serif;
+}
+
+.group-intro {
+  background: #edf3e9;
+  text-align: center;
+}
+
+.group-intro > p:not(.section-label) {
+  max-width: 750px;
+  margin: 20px auto;
+}
+
+.text-link {
+  color: #285238;
+  font-weight: 700;
+}
