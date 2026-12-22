@@ -9,10 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "air" 
-title                    : "Dr. Pathak’s Gossypium Research Group"
-title_separator          : "|"
-name                     : &name "Dr Dharminder Pathak"
-description              : &description "Research in cotton genetics, genomics, wide hybridisation and crop improvement."
+title: "Dr. Pathak's Gossypium Research Group"
+name: "Dr. Dharminder Pathak"
+description: "Cotton Research | Plant Breeding | Genetics | Insect Resistance"
 url                      : "https://priyamkath.github.io"
 baseurl                  : "/professor-website-demo"
 repository               : "Priyamkath/professor-website-demo"
