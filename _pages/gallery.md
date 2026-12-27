@@ -1,23 +1,44 @@
+
 ---
 title: "Gallery"
 permalink: /gallery/
-author_profile: true
+layout: single
+author_profile: false
 ---
 
-# Research Gallery
+<div class="gallery-page">
 
-A glimpse into the research activities of the Dr. Pathak’s Gossypium Research Group.
+<h1>Research in Pictures</h1>
+<p class="gallery-intro">
+A glimpse into our research activities, cotton experiments, laboratory work and team moments at Punjab Agricultural University.
+</p>
 
-## Field Research
+<h2>Research Activities</h2>
+<div class="gallery-grid">
+  <img src="{{ '/images/gallery/research-1.jpg' | relative_url }}" alt="Research activity">
+  <img src="{{ '/images/gallery/research-2.jpg' | relative_url }}" alt="Research activity">
+  <img src="{{ '/images/gallery/research-3.jpg' | relative_url }}" alt="Research activity">
+</div>
 
-Cotton field trials, germplasm evaluation and breeding activities.
+<h2>Cotton Research & Field Experiments</h2>
+<div class="gallery-grid">
+  <img src="{{ '/images/gallery/cotton-1.jpg' | relative_url }}" alt="Cotton field">
+  <img src="{{ '/images/gallery/cotton-2.jpg' | relative_url }}" alt="Cotton research">
+  <img src="{{ '/images/gallery/cotton-3.jpg' | relative_url }}" alt="Cotton plants">
+</div>
 
-## Laboratory Research
+<h2>Laboratory & Experiments</h2>
+<div class="gallery-grid">
+  <img src="{{ '/images/gallery/lab-1.jpg' | relative_url }}" alt="Laboratory research">
+  <img src="{{ '/images/gallery/lab-2.jpg' | relative_url }}" alt="Laboratory experiment">
+  <img src="{{ '/images/gallery/lab-3.jpg' | relative_url }}" alt="Laboratory work">
+</div>
 
-Laboratory experiments, microscopy, biochemical analysis and molecular studies.
+<h2>Team & Academic Events</h2>
+<div class="gallery-grid">
+  <img src="{{ '/images/gallery/team-1.jpg' | relative_url }}" alt="Research team">
+  <img src="{{ '/images/gallery/team-2.jpg' | relative_url }}" alt="Academic event">
+  <img src="{{ '/images/gallery/team-3.jpg' | relative_url }}" alt="Research group">
+</div>
 
-## Research Activities
-
-Academic events, scientific meetings, conferences and group activities.
-
-*Photographs will be added as research activities and images become available.*
+</div>
