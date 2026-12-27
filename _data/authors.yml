@@ -5,7 +5,7 @@ Pathak:
   uri         : "https://name.com"
   email       : "name@name.com"
   bio         : "Professor | Plant Breeding and Genetics"
-  avatar      : ""/images/sir.png""
+  avatar      : "/images/sir.png"
   twitter     : "name"
   google_plus : "Name"
 
