@@ -4,7 +4,6 @@ permalink: /contact/
 author_profile: false
 ---
 
-
 <div class="contact-page">
 
 We welcome academic interactions, research collaborations and scientific discussions.
@@ -29,5 +28,7 @@ Ludhiana, Punjab, India
 
 Punjab Agricultural University  
 Ludhiana, Punjab, India
+
+</div>
 
 </div>
