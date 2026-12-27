@@ -270,16 +270,28 @@
 
 /* Featured PI profile */
 
+.people-grid.pi-grid {
+  grid-template-columns: 300px;
+  justify-content: start;
+}
+
 .pi-grid .person-card {
+  width: 100%;
   max-width: 300px;
-  padding: 20px;
-  border: none;
-  background: #f5f8f2;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e5e9e2;
+  border-radius: 12px;
 }
 
 .pi-grid .person-card img {
-  height: 340px;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 9px;
 }
 
 /* Mobile layout */
