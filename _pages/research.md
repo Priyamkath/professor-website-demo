@@ -1,7 +1,7 @@
 ---
 title: "Research"
 permalink: /research/
-layout: single
+layout: follow
 author_profile: true
 ---
 
