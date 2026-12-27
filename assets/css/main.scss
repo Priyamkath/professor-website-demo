@@ -275,3 +275,27 @@
     height: auto;
   }
 }
+
+/* People page scientific background */
+
+body:has(.people-page) {
+  background-image:
+    linear-gradient(
+      rgba(248, 250, 243, 0.72),
+      rgba(248, 250, 243, 0.72)
+    ),
+    url('/professor-website-demo/images/people-background.png');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.people-page {
+  background: transparent;
+}
+
+.people-page .person-card {
+  background: rgba(255, 255, 255, 0.94);
+}
