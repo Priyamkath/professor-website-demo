@@ -5,25 +5,30 @@ author_profile: true
 
 # Our Research
 
-Our research focuses on cotton (*Gossypium*) genetics, breeding and genetic improvement, with an emphasis on utilising genetic diversity and modern approaches to address challenges in cotton production.
+Our research focuses on understanding the genetic, molecular and physiological basis of important traits in cotton, with an emphasis on developing improved germplasm and sustainable approaches to cotton production.
 
-## Research Areas
+Research Themes
 
-### 1. Cotton Genetics and Breeding
-Understanding genetic variation and its application in developing improved cotton genotypes.
+1. Cotton Genetics and Plant Breeding
 
-### 2. Wide Hybridisation and Introgression
-Exploring wild *Gossypium* species as valuable sources of novel genetic variation for cultivated cotton improvement.
+Exploring genetic diversity, inheritance and genetic factors governing economically important traits in cotton.
 
-### 3. Genomics and Molecular Breeding
-Identifying genomic regions and molecular markers associated with important agronomic and resistance traits.
+2. Genetic Improvement and Pre-breeding
 
-### 4. Biotic Stress Resistance
-Investigating genetic and physiological mechanisms associated with resistance to major cotton pests and diseases.
+Utilising diverse genetic resources and wild cotton relatives to broaden the genetic base of cultivated cotton.
 
-### 5. Genetic Resources and Pre-breeding
-Utilising diverse genetic resources to broaden the genetic base of cultivated cotton.
+3. Biotic Stress Resistance
 
-## Our Approach
+Investigating the genetic and physiological mechanisms associated with resistance to insect pests and diseases, including whitefly and cotton leaf curl disease.
 
-Integrating conventional breeding, genetic analysis, phenotyping and emerging genomic tools to support sustainable cotton improvement.
+4. Cotton Genomics and Molecular Breeding
+
+Applying genomic tools, molecular markers and genetic mapping approaches to identify useful genomic regions for cotton improvement.
+
+5. Plant–Insect Interactions
+
+Understanding the interactions between cotton plants and insect pests through morphological, biochemical and molecular approaches.
+
+Research Vision
+
+Our long-term goal is to translate genetic and biological knowledge into practical strategies for cotton improvement and sustainable agriculture.
