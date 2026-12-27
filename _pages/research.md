@@ -1,8 +1,9 @@
+---
 title: "Research"
 permalink: /research/
+layout: single
 author_profile: true
 ---
-
 # Our Research
 
 Our research focuses on understanding the genetic, molecular and physiological basis of important traits in cotton, with an emphasis on developing improved germplasm and sustainable approaches to cotton production.
