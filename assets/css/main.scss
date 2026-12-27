@@ -181,7 +181,18 @@
   }
 }
 
-/* People page section headings */
+
+/* =================================
+   PEOPLE PAGE — RESEARCH GROUP
+================================= */
+
+.people-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 25px 65px;
+}
+
+/* Section headings */
 
 .people-page h2 {
   font-family: Georgia, serif;
@@ -189,32 +200,115 @@
   font-size: 28px;
   border-bottom: 2px solid #dce7d5;
   padding-bottom: 10px;
-  margin-top: 50px;
-  margin-bottom: 25px;
+  margin-top: 55px;
+  margin-bottom: 28px;
 }
+
+/* Card grids */
+
+.people-grid {
+  display: grid;
+  gap: 28px;
+  margin: 25px 0 45px;
+  align-items: stretch;
+}
+
+.people-grid.three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.people-grid.two-columns {
+  grid-template-columns: repeat(2, minmax(0, 240px));
+}
+
+.people-grid.pi-grid {
+  grid-template-columns: minmax(0, 300px);
+}
+
+/* Individual profile cards */
 
 .person-card {
+  text-align: center;
+  padding: 18px;
+  border: 1px solid #e5e9e2;
+  border-radius: 12px;
+  background: #fff;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-/* People page width and alignment */
-
-.people-page {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 20px 25px 60px;
-}
-
-.people-page .pi-grid {
-  justify-content: start;
-}
-
-.people-page .person-card h3 {
-  color: #285238;
-  font-weight: 600;
 }
 
 .person-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Profile photographs */
+
+.person-card img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 9px;
+}
+
+/* Names and designations */
+
+.person-card h3 {
+  color: #285238;
+  font-size: 1.1em;
+  font-weight: 600;
+  margin: 14px 0 5px;
+}
+
+.person-card p {
+  margin: 4px 0;
+  font-size: 0.88em;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Featured PI profile */
+
+.pi-grid .person-card {
+  max-width: 300px;
+  padding: 20px;
+  border: none;
+  background: #f5f8f2;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.pi-grid .person-card img {
+  height: 340px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .people-page {
+    padding: 15px;
+  }
+
+  .people-page h2 {
+    font-size: 24px;
+    margin-top: 40px;
+  }
+
+  .people-grid.three-columns,
+  .people-grid.two-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .person-card {
+    padding: 10px;
+  }
+
+  .person-card img {
+    height: 210px;
+  }
+
+  .pi-grid .person-card img {
+    height: 280px;
+  }
 }
