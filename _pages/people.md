@@ -17,7 +17,7 @@ Principal Investigator
             background:#f7f8f3;">
 
   <img src="{{ '/images/sir.png' | relative_url }}"
-       alt="sir"
+       alt="Dr. Dharminder Pathak"
        style="width:230px;
               height:280px;
               object-fit:cover;
