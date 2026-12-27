@@ -1,11 +1,10 @@
+
 ---
 ---
 
 /*
- * This file controls what is imported from /_sass
- *
- * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * Main stylesheet
+ * Dr. Pathak's Gossypium Research Group
  */
 
 @import
@@ -36,10 +35,11 @@
     "layout/archive",
     "layout/sidebar"
 ;
-/* =================================
-   PATHAK GOSSYPIUM RESEARCH GROUP
-   Homepage design
-================================= */
+
+
+/* =========================================
+   HOMEPAGE — COTTON RESEARCH GROUP
+========================================= */
 
 .cotton-hero {
   min-height: 510px;
@@ -47,7 +47,11 @@
   align-items: center;
   padding: 65px 7%;
   background:
-    linear-gradient(90deg, rgba(12, 39, 25, 0.88), rgba(12, 39, 25, 0.18)),
+    linear-gradient(
+      90deg,
+      rgba(12, 39, 25, 0.88),
+      rgba(12, 39, 25, 0.18)
+    ),
     url('/professor-website-demo/images/Sunlit%20PAU%20Cotton%20Fields.png')
     center 48% / cover no-repeat;
   color: white;
@@ -145,51 +149,15 @@
   margin: 20px auto;
 }
 
-/* People page layout */
 
-.people-grid {
-  display: grid;
-  gap: 28px;
-  margin: 25px 0 45px;
-}
-
-.three-columns {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.two-columns {
-  grid-template-columns: repeat(2, minmax(0, 240px));
-}
-
-.pi-grid {
-  grid-template-columns: minmax(0, 260px);
-}
-
-.person-card img {
-  display: block;
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 9px;
-}
-
-@media (max-width: 600px) {
-  .three-columns,
-  .two-columns {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-
-/* =================================
+/* =========================================
    PEOPLE PAGE — RESEARCH GROUP
-================================= */
+========================================= */
 
 .people-page {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 25px 25px 65px;
+  padding: 30px 25px 65px;
 }
 
 /* Section headings */
@@ -199,12 +167,11 @@
   color: #285238;
   font-size: 28px;
   border-bottom: 2px solid #dce7d5;
-  padding-bottom: 10px;
-  margin-top: 55px;
-  margin-bottom: 28px;
+  padding-bottom: 12px;
+  margin: 50px 0 28px;
 }
 
-/* Card grids */
+/* Profile grids */
 
 .people-grid {
   display: grid;
@@ -228,11 +195,13 @@
 /* Individual profile cards */
 
 .person-card {
+  width: 100%;
+  box-sizing: border-box;
   text-align: center;
   padding: 18px;
   border: 1px solid #e5e9e2;
   border-radius: 12px;
-  background: #fff;
+  background: #ffffff;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -252,6 +221,19 @@
   border-radius: 9px;
 }
 
+/* Principal Investigator */
+
+.pi-grid .person-card {
+  max-width: 300px;
+  background: #f5f8f2;
+}
+
+.pi-grid .person-card img {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+}
+
 /* Names and designations */
 
 .person-card h3 {
@@ -264,39 +246,21 @@
 .person-card p {
   margin: 4px 0;
   font-size: 0.88em;
-  color: #666;
+  color: #666666;
   line-height: 1.5;
 }
 
-/* Featured PI profile */
-
-.people-grid.pi-grid {
-  grid-template-columns: 300px;
-  justify-content: start;
-}
-
-.pi-grid .person-card {
-  width: 100%;
-  max-width: 300px;
-  padding: 18px;
-  background: #fff;
-  border: 1px solid #e5e9e2;
-  border-radius: 12px;
-}
-
-.pi-grid .person-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 9px;
-}
-
-/* Mobile layout */
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
 
 @media (max-width: 600px) {
+
+  .cotton-hero {
+    min-height: 400px;
+    padding: 40px 6%;
+  }
+
   .people-page {
     padding: 15px;
   }
@@ -321,6 +285,6 @@
   }
 
   .pi-grid .person-card img {
-    height: 280px;
+    height: auto;
   }
 }
