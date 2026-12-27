@@ -165,30 +165,13 @@
   grid-template-columns: minmax(0, 260px);
 }
 
-.person-card {
-  text-align: center;
-  padding: 15px;
-  border: 1px solid #e5e5e5;
-  border-radius: 12px;
-  background: #fff;
-}
-
 .person-card img {
+  display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 280px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 9px;
-}
-
-.person-card h3 {
-  margin: 12px 0 4px;
-  font-size: 1.05em;
-}
-
-.person-card p {
-  margin: 3px 0;
-  font-size: 0.85em;
-  color: #666;
 }
 
 @media (max-width: 600px) {
