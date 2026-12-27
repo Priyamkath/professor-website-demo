@@ -4,16 +4,37 @@ permalink: /contact/
 author_profile: false
 ---
 
-# Contact Our Research Group
 
-**Dr. Pathak’s Gossypium Research Group**
+---
+title: "Contact"
+permalink: /contact/
+layout: single
+author_profile: false
+---
 
-Department of Plant Breeding and Genetics  
+<div class="contact-page">
+
+We welcome academic interactions, research collaborations and scientific discussions.
+
+## Principal Investigator
+
+**Dr. Dharminder Pathak**
+
+Department of Plant Breeding and Genetics
+
+Punjab Agricultural University
+
+Ludhiana, Punjab, India
+
+## Contact Information
+
+**Email:** [dharminderpathak@pau.edu]
+
+**Institution:** Punjab Agricultural University, Ludhiana
+
+## Location
+
 Punjab Agricultural University  
 Ludhiana, Punjab, India
 
-## Academic Enquiries
-
-For research collaborations, academic discussions and enquiries related to cotton genetics and breeding, please contact the Department of Plant Breeding and Genetics at Punjab Agricultural University.
-
-*Official contact details will be added after verification.*
+</div>
