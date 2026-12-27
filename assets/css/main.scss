@@ -276,15 +276,16 @@
   }
 }
 
-/* People page scientific background */
+/* Scientific background for People and Research pages */
 
-body:has(.people-page) {
+body:has(.people-page),
+body:has(.research-page) {
   background-image:
     linear-gradient(
-      rgba(248, 250, 243, 0.72),
-      rgba(248, 250, 243, 0.72)
+      rgba(248, 250, 243, 0.76),
+      rgba(248, 250, 243, 0.76)
     ),
-    url('/professor-website-demo/images/people-background.png.png');
+    url('/professor-website-demo/images/people-background.png');
 
   background-size: cover;
   background-position: center;
@@ -292,10 +293,12 @@ body:has(.people-page) {
   background-repeat: no-repeat;
 }
 
-.people-page {
+.people-page,
+.research-page {
   background: transparent;
 }
 
-.people-page .person-card {
+.people-page .person-card,
+.research-page .research-card {
   background: rgba(255, 255, 255, 0.94);
 }
