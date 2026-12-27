@@ -5,13 +5,6 @@ author_profile: false
 ---
 
 
----
-title: "Contact"
-permalink: /contact/
-layout: single
-author_profile: false
----
-
 <div class="contact-page">
 
 We welcome academic interactions, research collaborations and scientific discussions.
