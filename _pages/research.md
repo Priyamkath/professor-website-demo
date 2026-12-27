@@ -1,33 +1,23 @@
 ---
 title: "Research"
 permalink: /research/
-layout: follow
+layout: single
 author_profile: true
 ---
 
 Our research focuses on understanding the genetic, molecular and physiological basis of important traits in cotton, with an emphasis on developing improved germplasm and sustainable approaches to cotton production.
 
-Research Themes
+## Research Themes
 
-1. Cotton Genetics and Plant Breeding
+- **Cotton Genetics and Plant Breeding:** Exploring genetic diversity, inheritance and genetic factors governing economically important traits in cotton.
 
-Exploring genetic diversity, inheritance and genetic factors governing economically important traits in cotton.
+- **Genetic Improvement and Pre-breeding:** Utilising diverse genetic resources and wild cotton relatives to broaden the genetic base of cultivated cotton.
 
-2. Genetic Improvement and Pre-breeding
+- **Biotic Stress Resistance:** Investigating genetic and physiological mechanisms associated with resistance to insect pests and diseases.
 
-Utilising diverse genetic resources and wild cotton relatives to broaden the genetic base of cultivated cotton.
+- **Cotton Genomics and Molecular Breeding:** Applying genomic tools, molecular markers and genetic mapping approaches for cotton improvement.
 
-3. Biotic Stress Resistance
-
-Investigating the genetic and physiological mechanisms associated with resistance to insect pests and diseases, including whitefly and cotton leaf curl disease.
-
-4. Cotton Genomics and Molecular Breeding
-
-Applying genomic tools, molecular markers and genetic mapping approaches to identify useful genomic regions for cotton improvement.
-
-5. Plant–Insect Interactions
-
-Understanding the interactions between cotton plants and insect pests through morphological, biochemical and molecular approaches.
+- **Plant–Insect Interactions:** Understanding cotton–insect interactions through morphological, biochemical and molecular approaches.
 
 Research Vision
 
