@@ -37,8 +37,16 @@ Research interests: Cotton breeding, genetic improvement, wide hybridisation and
 
 Research Scholars
 
-Our research scholars work on diverse aspects of cotton genetics, plant breeding, genomics and stress resistance.
+## Research Fellows
 
+### Ph.D. Research Scholars
+
+- **[Sunidhi Saroch]** — Ph.D. Scholar, Plant Breeding and Genetics
+- **[Priyam Kathuria]** — Ph.D. Scholar, Plant Breeding and Genetics
+
+### M.Sc. Research Scholars
+
+- **[Anmoldeep Kaur]** — M.Sc. Scholar, Plant Breeding and Genetics
 Students and Collaborators
 
 We value academic collaboration and encourage interdisciplinary research to address emerging challenges in cotton improvement.
