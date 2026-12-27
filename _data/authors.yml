@@ -1,11 +1,11 @@
-# Authors
+# Author
 
-Dr. Pathak:
+Pathak:
   name        : "Dr. Dharminder Pathak"
   uri         : "https://name.com"
   email       : "name@name.com"
   bio         : "Professor | Plant Breeding and Genetics"
-  avatar      : "sir.png"
+  avatar      : ""/images/sir.png""
   twitter     : "name"
   google_plus : "Name"
 
