@@ -1,10 +1,13 @@
 ---
 title: "Contact"
 permalink: /contact/
+layout: single
 author_profile: false
 ---
 
 <div class="contact-page">
+
+# Get in Touch
 
 We welcome academic interactions, research collaborations and scientific discussions.
 
@@ -20,7 +23,7 @@ Ludhiana, Punjab, India
 
 ## Contact Information
 
-**Email:** [dharminderpathak@pau.edu]
+**Email:** [Official email to be added]
 
 **Institution:** Punjab Agricultural University, Ludhiana
 
@@ -28,7 +31,5 @@ Ludhiana, Punjab, India
 
 Punjab Agricultural University  
 Ludhiana, Punjab, India
-
-</div>
 
 </div>
