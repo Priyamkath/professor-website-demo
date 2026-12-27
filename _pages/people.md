@@ -12,7 +12,7 @@ The Gossypium Research Group brings together researchers and students working to
 
 <div class="people-grid pi-grid">
   <div class="person-card">
-    <img src="/images/sir.png' | relative_url " 
+    <img src= /images/sir.png 
       alt="Dr. Dharminder Pathak">
     <h3>Dr. Dharminder Pathak</h3>
     <p>Professor</p>
@@ -50,13 +50,13 @@ The Gossypium Research Group brings together researchers and students working to
 
   <div class="person-card">
     <img src="{{ '/images/sunidhi.jpg' | relative_url }}" alt="Sunidhi">
-    <h3>Sunidhi</h3>
+    <h3>Sunidhi Saroch</h3>
     <p>Ph.D. Research Scholar</p>
   </div>
 
   <div class="person-card">
     <img src="{{ '/images/priyam.jpg' | relative_url }}" alt="Priyam">
-    <h3>Priyam</h3>
+    <h3>Priyam Kathuria</h3>
     <p>Ph.D. Research Scholar</p>
   </div>
 
@@ -68,13 +68,13 @@ The Gossypium Research Group brings together researchers and students working to
 
   <div class="person-card">
     <img src="{{ '/images/msc-student.jpg' | relative_url }}" alt="M.Sc. Research Scholar">
-    <h3>M.Sc. Student</h3>
+    <h3>Anmoldeep Kaur</h3>
     <p>M.Sc. Research Scholar</p>
   </div>
 
   <div class="person-card">
     <img src="{{ '/images/anushka.jpg' | relative_url }}" alt="Anushka">
-    <h3>Anushka</h3>
+    <h3>Anushka Sharma</h3>
     <p>M.Sc. Student</p>
   </div>
 
