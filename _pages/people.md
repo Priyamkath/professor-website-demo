@@ -10,7 +10,7 @@ The Gossypium Research Group brings together researchers and students working to
 
 <h2>Principal Investigator</h2>
 
-<div class="people-grid pi-grid">
+<div class="people-page">
   <div class="person-card">
    <img src="https://raw.githubusercontent.com/Priyamkath/professor-website-demo/master/images/sir.png"
      alt="Dr. Dharminder Pathak">
