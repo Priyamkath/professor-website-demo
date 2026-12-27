@@ -9,14 +9,14 @@ Our Team
 The Gossypium Research Group brings together researchers and students working towards the genetic improvement of cotton.
 
 Principal Investigator
+
 <div style="display:inline-block;
             padding:6px;
             border:2px solid #b59b55;
             border-radius:14px;
-            background:#f7f8f3;
-            box-shadow:0 4px 14px rgba(0,0,0,0.15);">
+            background:#f7f8f3;">
 
-  <img src="/images/sir.png"
+  <img src="{{ '/images/sir.png' | relative_url }}"
        alt="sir"
        style="width:230px;
               height:280px;
