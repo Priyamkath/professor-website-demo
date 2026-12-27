@@ -16,7 +16,7 @@ Principal Investigator
             background:#f7f8f3;
             box-shadow:0 4px 14px rgba(0,0,0,0.15);">
 
-  <img src="/images/dr-dharminder-pathak.jpg"
+  <img src="/images/sir.png"
        alt="sir"
        style="width:230px;
               height:280px;
