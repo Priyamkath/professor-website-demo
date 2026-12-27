@@ -145,6 +145,27 @@
   margin: 20px auto;
 }
 
+ object-fit: cover;
+  border-radius: 9px;
+}
+
+.person-card h3 {
+  margin: 12px 0 4px;
+  font-size: 1.05em;
+}
+
+.person-card p {
+  margin: 3px 0;
+  font-size: 0.85em;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .three-columns,
+  .two-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .text-link {
   color: #285238;
   font-weight: 700;
