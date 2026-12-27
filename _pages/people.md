@@ -47,6 +47,7 @@ Research Scholars
 ### M.Sc. Research Scholars
 
 - **[Anmoldeep Kaur]** — M.Sc. Scholar, Plant Breeding and Genetics
+
 Students and Collaborators
 
 We value academic collaboration and encourage interdisciplinary research to address emerging challenges in cotton improvement.
