@@ -1,7 +1,8 @@
 ---
+layout: page
 title: "Publications"
 permalink: /publications/
-author_profile: true
+subtitle: "Research contributions from Dr. Dharminder Pathak's Gossypium Research Group"
 ---
 
 <style>
