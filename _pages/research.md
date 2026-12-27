@@ -22,3 +22,7 @@ Our research focuses on understanding the genetic, molecular and physiological b
 Research Vision
 
 Our long-term goal is to translate genetic and biological knowledge into practical strategies for cotton improvement and sustainable agriculture.
+
+<div class="research-page">
+  </div>
+  
