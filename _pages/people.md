@@ -12,7 +12,8 @@ The Gossypium Research Group brings together researchers and students working to
 
 <div class="people-grid pi-grid">
   <div class="person-card">
-    <img src="{{ '/images/sir.png' | relative_url }}" alt="Dr. Dharminder Pathak">
+    <img src="/images/sir.png' | relative_url " 
+      alt="Dr. Dharminder Pathak">
     <h3>Dr. Dharminder Pathak</h3>
     <p>Professor</p>
     <p>Plant Breeding and Genetics</p>
