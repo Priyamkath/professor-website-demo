@@ -4,9 +4,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-subtitle: "Research contributions from Dr. Dharminder Pathak's Gossypium Research Group"
----
-
 <style>
   :root {
     --primary-color: #2e5a44;
