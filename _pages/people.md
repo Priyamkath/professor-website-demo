@@ -8,46 +8,73 @@ Our Team
 
 The Gossypium Research Group brings together researchers and students working towards the genetic improvement of cotton.
 
-Principal Investigator
+<h2>Principal Investigator</h2>
 
-<div style="display:inline-block;
-            padding:6px;
-            border:2px solid #b59b55;
-            border-radius:14px;
-            background:#f7f8f3;
-            box-shadow:0 4px 14px rgba(0,0,0,0.15);">
-
-  <img src="https://raw.githubusercontent.com/Priyamkath/professor-website-demo/master/images/sir.png"
-       alt="Dr. Dharminder Pathak"
-       style="width:230px;
-              height:280px;
-              object-fit:cover;
-              border:3px solid #244b38;
-              border-radius:9px;
-              display:block;">
+<div class="people-grid pi-grid">
+  <div class="person-card">
+    <img src="{{ '/images/sir.png' | relative_url }}" alt="Dr. Dharminder Pathak">
+    <h3>Dr. Dharminder Pathak</h3>
+    <p>Professor</p>
+    <p>Plant Breeding and Genetics</p>
+  </div>
 </div>
 
-Dr. Dharminder Pathak
+<h2>Research Fellows</h2>
 
-Professor
-Department of Plant Breeding and Genetics
-Punjab Agricultural University, Ludhiana, India
+<div class="people-grid three-columns">
 
-Research interests: Cotton breeding, genetic improvement, wide hybridisation and resistance to biotic stresses.
+  <div class="person-card">
+    <img src="{{ '/images/srf.jpg' | relative_url }}" alt="Senior Research Fellow">
+    <h3>SRF</h3>
+    <p>Senior Research Fellow</p>
+  </div>
 
-Research Scholars
+  <div class="person-card">
+    <img src="{{ '/images/yp2.jpg' | relative_url }}" alt="Young Professional II">
+    <h3>YP-II</h3>
+    <p>Young Professional II</p>
+  </div>
 
-## Research Fellows
+  <div class="person-card">
+    <img src="{{ '/images/field-manager.jpg' | relative_url }}" alt="Field Manager">
+    <h3>Field Manager</h3>
+    <p>Field Management</p>
+  </div>
 
-### Ph.D. Research Scholars
+</div>
 
-- **[Sunidhi Saroch]** — Ph.D. Scholar, Plant Breeding and Genetics
-- **[Priyam Kathuria]** — Ph.D. Scholar, Plant Breeding and Genetics
+<h2>Ph.D. Research Scholars</h2>
 
-### M.Sc. Research Scholars
+<div class="people-grid two-columns">
 
-- **[Anmoldeep Kaur]** — M.Sc. Scholar, Plant Breeding and Genetics
+  <div class="person-card">
+    <img src="{{ '/images/sunidhi.jpg' | relative_url }}" alt="Sunidhi">
+    <h3>Sunidhi</h3>
+    <p>Ph.D. Research Scholar</p>
+  </div>
 
-Students and Collaborators
+  <div class="person-card">
+    <img src="{{ '/images/priyam.jpg' | relative_url }}" alt="Priyam">
+    <h3>Priyam</h3>
+    <p>Ph.D. Research Scholar</p>
+  </div>
 
-We value academic collaboration and encourage interdisciplinary research to address emerging challenges in cotton improvement.
+</div>
+
+<h2>M.Sc. Research Scholars</h2>
+
+<div class="people-grid two-columns">
+
+  <div class="person-card">
+    <img src="{{ '/images/msc-student.jpg' | relative_url }}" alt="M.Sc. Research Scholar">
+    <h3>M.Sc. Student</h3>
+    <p>M.Sc. Research Scholar</p>
+  </div>
+
+  <div class="person-card">
+    <img src="{{ '/images/anushka.jpg' | relative_url }}" alt="Anushka">
+    <h3>Anushka</h3>
+    <p>M.Sc. Student</p>
+  </div>
+
+</div>
