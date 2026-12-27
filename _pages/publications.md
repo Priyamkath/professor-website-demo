@@ -4,10 +4,6 @@ permalink: /publications/
 author_profile: true
 ---
 
----
-layout: page
-title: "Publications"
-permalink: /publications/
 subtitle: "Research contributions from Dr. Dharminder Pathak's Gossypium Research Group"
 ---
 
