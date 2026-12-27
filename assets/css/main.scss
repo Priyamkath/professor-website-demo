@@ -1,10 +1,11 @@
-
 ---
 ---
 
 /*
- * Main stylesheet
- * Dr. Pathak's Gossypium Research Group
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
 @import
@@ -35,11 +36,10 @@
     "layout/archive",
     "layout/sidebar"
 ;
-
-
-/* =========================================
-   HOMEPAGE — COTTON RESEARCH GROUP
-========================================= */
+/* =================================
+   PATHAK GOSSYPIUM RESEARCH GROUP
+   Homepage design
+================================= */
 
 .cotton-hero {
   min-height: 510px;
@@ -47,11 +47,7 @@
   align-items: center;
   padding: 65px 7%;
   background:
-    linear-gradient(
-      90deg,
-      rgba(12, 39, 25, 0.88),
-      rgba(12, 39, 25, 0.18)
-    ),
+    linear-gradient(90deg, rgba(12, 39, 25, 0.88), rgba(12, 39, 25, 0.18)),
     url('/professor-website-demo/images/Sunlit%20PAU%20Cotton%20Fields.png')
     center 48% / cover no-repeat;
   color: white;
@@ -150,9 +146,9 @@
 }
 
 
-/* =========================================
+/* =================================
    PEOPLE PAGE — RESEARCH GROUP
-========================================= */
+================================= */
 
 .people-page {
   max-width: 1100px;
@@ -192,7 +188,7 @@
   grid-template-columns: minmax(0, 300px);
 }
 
-/* Individual profile cards */
+/* Profile cards */
 
 .person-card {
   width: 100%;
@@ -201,16 +197,16 @@
   padding: 18px;
   border: 1px solid #e5e9e2;
   border-radius: 12px;
-  background: #ffffff;
+  background: #fff;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .person-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
 }
 
-/* Profile photographs */
+/* Photographs */
 
 .person-card img {
   display: block;
@@ -246,28 +242,19 @@
 .person-card p {
   margin: 4px 0;
   font-size: 0.88em;
-  color: #666666;
+  color: #666;
   line-height: 1.5;
 }
 
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
+/* Responsive layout */
 
 @media (max-width: 600px) {
-
-  .cotton-hero {
-    min-height: 400px;
-    padding: 40px 6%;
-  }
-
   .people-page {
     padding: 15px;
   }
 
   .people-page h2 {
     font-size: 24px;
-    margin-top: 40px;
   }
 
   .people-grid.three-columns,
