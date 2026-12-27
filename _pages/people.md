@@ -14,7 +14,8 @@ The Gossypium Research Group brings together researchers and students working to
 <div class="people-page">
   <div class="person-card">
    <img src="https://raw.githubusercontent.com/Priyamkath/professor-website-demo/master/images/sir.png"
-     alt="Dr. Dharminder Pathak">
+     alt="Dr. Dharminder Pathak"
+     style="width:220px; height:auto; display:block; margin:0 auto;">
     <h3>Dr. Dharminder Pathak</h3>
     <p>Principal Cotton Breeder</p>
     <p>Plant Breeding and Genetics</p>
