@@ -149,6 +149,42 @@
   border-radius: 9px;
 }
 
+
+/* People page layout */
+
+.people-grid {
+  display: grid;
+  gap: 28px;
+  margin: 25px 0 45px;
+}
+
+.three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.two-columns {
+  grid-template-columns: repeat(2, minmax(0, 240px));
+}
+
+.pi-grid {
+  grid-template-columns: minmax(0, 260px);
+}
+
+.person-card {
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.person-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
 .person-card h3 {
   margin: 12px 0 4px;
   font-size: 1.05em;
@@ -165,8 +201,4 @@
   .two-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-.text-link {
-  color: #285238;
-  font-weight: 700;
 }
